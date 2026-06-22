@@ -1,4 +1,4 @@
-# DARJS Test Dashboard
+# DARJS Dashboard
 
 ## Overview
 This is a simple test web application built using **C# and ASP.NET Core (.NET 9)**.  
