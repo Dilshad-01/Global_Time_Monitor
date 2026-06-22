@@ -1,0 +1,7 @@
+C:\Users\Mohamed Dilshad KP\Documents\New\AzureTestSite\publish\AzureTestSite.exe
+C:\Users\Mohamed Dilshad KP\Documents\New\AzureTestSite\publish\appsettings.Development.json
+C:\Users\Mohamed Dilshad KP\Documents\New\AzureTestSite\publish\appsettings.json
+C:\Users\Mohamed Dilshad KP\Documents\New\AzureTestSite\publish\AzureTestSite.dll
+C:\Users\Mohamed Dilshad KP\Documents\New\AzureTestSite\publish\AzureTestSite.deps.json
+C:\Users\Mohamed Dilshad KP\Documents\New\AzureTestSite\publish\AzureTestSite.runtimeconfig.json
+C:\Users\Mohamed Dilshad KP\Documents\New\AzureTestSite\publish\AzureTestSite.pdb
